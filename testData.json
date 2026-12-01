@@ -1,0 +1,14 @@
+{
+"username": "Samreen Siddiqui",
+"email": "testing@example.com",
+"password": "test@example.com",
+"name": "Samreen",
+"interests": ["Cypress", "Appium"],
+"gender": "female",
+"address": {
+    "street": "123 Main St",
+    "city": "Anytown",
+    "state": "CA",
+    "zip": "12345"
+  }
+}
